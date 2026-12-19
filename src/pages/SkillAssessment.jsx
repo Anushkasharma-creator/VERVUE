@@ -8,7 +8,7 @@ import './SkillAssessment.css';
 
 import questionBank from "./questions";
 
-const API_URL = 'http://127.0.0.1:5000';
+const API_URL = 'https://vervue.onrender.com';
 
 const categories = [
   'All Categories',

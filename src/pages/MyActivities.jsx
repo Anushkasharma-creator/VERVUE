@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import vervueMark from '../assets/vervue-mark.png';
 import './MyActivities.css';
 
-const API_URL = 'http://127.0.0.1:5000';
+const API_URL = 'https://vervue.onrender.com';
 
 function MyActivities() {
   const [activities, setActivities] = useState([]);

@@ -58,7 +58,7 @@ const handleAnalyze = async () => {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:5000/analyze-resume',
+      'https://vervue.onrender.com/analyze-resume',
       {
         method: 'POST',
         headers: {
