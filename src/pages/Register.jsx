@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import vervueMark from '../assets/vervue-mark.png';
 import './Register.css';
 
-const API_URL = 'http://192.168.0.100:5000';
+const API_URL = 'https://vervue.onrender.com';
 function Register() {
   const navigate = useNavigate();
 
